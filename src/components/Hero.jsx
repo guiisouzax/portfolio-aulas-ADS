@@ -11,7 +11,7 @@ export default function Hero() {
         </p>
         <a className="btn" href="#projetos">Ver projetos</a>
       </div>
-      <img className="hero-photo" src="public/gui.jpeg" alt="Foto de Guilherme Souza" />
+      <img className="hero-photo" src="/gui.jpeg" alt="Foto de Guilherme Souza" />
     </section>
   )
 }
